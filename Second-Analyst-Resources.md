@@ -1,0 +1,1 @@
+More note on how to perform analyst roles 
